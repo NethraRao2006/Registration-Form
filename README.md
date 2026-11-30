@@ -22,5 +22,6 @@ The included `Dockerfile` makes this app deployable as a Render Web Service:
 2. In Render, choose **New +** > **Web Service**, and connect the repository.
 3. Select **Docker** as the runtime and create the service.
 4. Wait for the deployment to finish, then open the service's `onrender.com` URL.
+5. click the link https://registration-form-l2pj.onrender.com/index.php
 
 The hosted app uses the same PHP form and does not require environment variables or a database.
