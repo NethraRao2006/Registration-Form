@@ -1,8 +1,8 @@
 # Student Registration Form
 
-A responsive online application form built with PHP, HTML, CSS, JavaScript, and jQuery. Valid submissions are displayed as a formatted confirmation page. The form validates input in the browser and again on the server, and escapes submitted values before displaying them.
+A responsive student application form built with PHP, HTML, CSS, JavaScript, and jQuery. It includes text, email, phone, date, select, radio, checkbox, and textarea controls, plus submit and reset buttons. Valid submissions are displayed as a formatted confirmation page. The form validates input in the browser and again on the server, and escapes submitted values before displaying them.
 
-> This assignment example does not save submissions to a database. Submitted details are only shown in the response page.
+> This assignment example does not save submissions to a database or accept file uploads. Submitted details are only shown in the response page.
 
 ## Run locally
 
