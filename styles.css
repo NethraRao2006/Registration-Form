@@ -478,12 +478,12 @@ textarea[aria-invalid="true"] {
 }
 
 .result-card h2 {
-    font-size: 40px;
+    font-size: 20px;
     line-height: 1.12;
 }
 
 .result-card > .eyebrow {
-    font-size: 0.78rem;
+    font-size: 40px;
 }
 
 .details-list {

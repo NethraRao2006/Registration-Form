@@ -157,7 +157,7 @@ $hasErrors = count($errors) > 0;
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Complete the online student registration form.">
     <title>Student Registration</title>
-    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
     <main class="page-shell">
