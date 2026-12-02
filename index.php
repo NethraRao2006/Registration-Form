@@ -164,7 +164,7 @@ $hasErrors = count($errors) > 0;
         <section class="form-panel" aria-labelledby="page-title">
             <header class="page-header">
                 <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
-                <h1 id="page-title">Student application</h1>
+                <h1 id="page-title">Student Registration Form</h1>
                 <p>Tell us a little about yourself and what you would like to study.</p>
                 <div class="form-note"><span class="note-dot" aria-hidden="true"></span> A few minutes to complete <span aria-hidden="true">&middot;</span> No account needed</div>
             </header>
