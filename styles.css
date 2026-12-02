@@ -473,12 +473,12 @@ textarea[aria-invalid="true"] {
     border-radius: 50%;
     color: #258d78;
     background: #ecfaf5;
-    font-size: 40px;
+    font-size: 60px;
     font-weight: 700;
 }
 
 .result-card h2 {
-    font-size: clamp(30px, 5vw, 40px);
+    font-size: 60px;
     line-height: 1.12;
 }
 
