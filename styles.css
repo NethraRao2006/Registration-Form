@@ -465,20 +465,20 @@ textarea[aria-invalid="true"] {
 
 .success-mark {
     display: grid;
-    width: 96px;
-    height: 96px;
+    width: 112px;
+    height: 112px;
     margin: 0 auto 22px;
     place-items: center;
     border: 1px solid #d5f0e9;
     border-radius: 50%;
     color: #258d78;
     background: #ecfaf5;
-    font-size: 60px;
+    font-size: 80px;
     font-weight: 700;
 }
 
 .result-card h2 {
-    font-size: 60px;
+    font-size: 40px;
     line-height: 1.12;
 }
 
