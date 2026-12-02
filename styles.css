@@ -59,7 +59,7 @@ body {
 .eyebrow {
     display: inline-block;
     margin: 0 0 13px;
-    color: var(--accent);
+    color: rgb(25, 93, 25);
     font-size: 30px;
     font-weight: 700;
     
