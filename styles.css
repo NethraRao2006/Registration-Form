@@ -60,7 +60,7 @@ body {
     display: inline-block;
     margin: 0 0 13px;
     color: var(--accent);
-    font-size: 0.69rem;
+    font-size: 40px;
     font-weight: 700;
     letter-spacing: 0.15em;
 }
